@@ -1,0 +1,53 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "苏州市立医院",
+        "type": "医院"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [120.61670527556761, 31.303836768755602]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "沧浪亭",
+        "type": "旅游景点"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [120.62143662804314, 31.296667921271034]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "苏州中学",
+        "type": "中学"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [120.61735713552565, 31.296942951055016]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "苏州大学",
+        "type": "大学"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [120.63572666267198, 31.306980988866236]
+      }
+    }
+
+  ]
+}
